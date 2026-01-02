@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Date & Time</title>
+    <link rel="stylesheet" href="./style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/moment.js/2.30.1/moment-with-locales.min.js" integrity="sha512-4F1cxYdMiAW98oomSLaygEwmCnIP38pb4Kx70yQYqRwLVCs3DbRumfBq82T08g/4LJ/smbFGFpmeFlQgoDccgg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+</head>
+<body>
+  <div class="wrapper">
+    <h1>Date & Time</h1>
+    <p class="my-para" aria-live="polite" aria-atomic="true"></p>
+    <div class="controls">
+      <button id="toggle-btn" class="btn" aria-pressed="false">Stop</button>
+      <button id="stop-alarm" class="btn" disabled aria-disabled="true">Stop Alarm</button>
+      <button id="theme-btn" class="btn" aria-pressed="false" title="Toggle theme (t)">Theme</button>
+      <span class="small" id="theme-label">Dark</span>
+      <span class="small" id="status">Running</span>
+      <span class="small" id="heartbeat" aria-hidden="true">—</span>
+    </div>
+    <div class="alarm-setup">
+      <input id="alarm-input" type="datetime-local" aria-label="Alarm time">
+      <button id="set-alarm" class="btn">Set Alarm</button>
+    </div>
+    <ul id="alarms-list" class="alarms" aria-live="polite"></ul>
+  </div>
+  <script src="./app.js"></script>
+</body>
+</html>
